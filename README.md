@@ -239,6 +239,7 @@ Following providers and products are listed in alphabetical order.
 - [Paizacloud](https://paiza.cloud/en/jupyter-notebook-online) `alive` — browser-based web development environment.
 - [Release](https://release.com/) `alive` — Vercel-style git-push deploys for full-stack apps.
 - [Replit](https://replit.com/) `alive` — build and deploy apps and sites collaboratively with AI.
+- [Sandscale](https://sandscale.dev) `alive` — cloud environments for coding agents, with up to 30 per developer and up to 16 cores and 32 GB each.
 - [Signadot](https://www.signadot.com/) `alive` — fast ephemeral Kubernetes sandboxes for code changes.
 - [Sourcelair](https://ide.sourcelair.com/home) `alive` — online IDE supporting 25+ languages with Git, GitHub, and Heroku integration.
 - [Stackblitz](https://stackblitz.com/) `alive` — instant in-browser dev environments powered by WebContainers.
