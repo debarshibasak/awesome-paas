@@ -88,6 +88,7 @@ Following providers and products are listed in alphabetical order.
 - [SailOps](https://sailops.io/en/) `alive` — French container PaaS: runs images from any registry with managed PostgreSQL, MariaDB and Valkey, gateways with automatic TLS and built-in monitoring; customer data hosted in Paris on Scaleway and OVHcloud, billed in EUR.
 - [Scalingo](https://scalingo.com) `alive` — French PaaS, European Heroku alternative.
 - [Sevalla](https://sevalla.com) `alive` — modern application hosting platform from Kinsta.
+- [Simafri App Hosting](https://www.simafri.com/en/app-hosting/) `alive` - managed hosting for Laravel, Symfony and Node.js applications on allocated cores, memory and disk, with no system to administer; deploy over SSH, with Git or from GitHub, MariaDB or PostgreSQL included, security, updates and backups handled by Simafri. From US$9.99 excl. tax per month.
 - [Sliplane.io](https://sliplane.io) `alive` — fully managed Container as a Service platform that simplifies Docker hosting.
 - [SnapDeploy](https://snapdeploy.dev) `alive` — Docker container hosting on AWS. Deploy for free, pay only when you need always on.
 - [sota.io](https://sota.io) `alive` — EU-native managed PaaS on Hetzner Germany infrastructure, git-push deploy for any language, managed PostgreSQL 17 included, no US parent/CLOUD Act exposure, from EUR 9/month.
