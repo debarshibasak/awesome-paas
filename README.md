@@ -201,6 +201,7 @@ Following providers and products are listed in alphabetical order.
 - [Opsifier](https://opsifier.com) `alive` — Open-source, self-hosted control panel that deploys apps and databases on your own server from a web interface, using Docker Swarm and Traefik.
 - [Peon](https://peon.sh) `alive` - open source self-hosted Docker PaaS for Git apps, Compose stacks, databases, and static sites (alternative to Vercel, Heroku).
 - [Piku](https://github.com/piku/piku) `alive` — the tiniest PaaS you've ever seen; git push deployments to your own servers.
+- [Ployz](https://ployz.dev) `alive` — deploys apps, databases and a preview per pull request to Linux servers you rent, driven from a dashboard, a CLI or your coding agent over MCP.
 - [Plural](https://www.plural.sh) `alive` — open-source platform for deploying applications on Kubernetes.
 - [Podi](https://github.com/coderofsalvation/podi) `alive` — cute (~7kb) gitops utility to turn servers into PaaS platforms using git+ssh.
 - [Porter](https://porter.run) `alive` — deploys apps effortlessly to your own AWS, GCP, or Azure account; SOC 2 & HIPAA compliant with autoscaling.
