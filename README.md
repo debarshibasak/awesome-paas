@@ -197,7 +197,7 @@ Following providers and products are listed in alphabetical order.
 - [Kubeless](https://kubeless.io/) `defunct` — Kubernetes-native serverless framework; the repository was archived on December 15, 2021 and is no longer maintained.
 - [Kubernetes](https://kubernetes.io/) `alive` — production-grade container orchestration.
 - [Kubero](https://github.com/kubero-dev/kubero) `alive` — free, self-hosted PaaS alternative running on Kubernetes.
-- [Levelrail](https://levelrail.com) `alive` - open source, self-hosted deployment platform: git push to your own servers with automatic HTTPS, previews, one-click rollback and built-in metrics and logs; agents connect outbound over mutual TLS.
+- [Levelrail](https://levelrail.com) `alive` — open source, self-hosted deployment platform: git push to your own servers with automatic HTTPS, rollbacks and built-in metrics and logs.
 - [Linx](https://linx.software) `alive` — low-code iPaaS platform for integration, API development, and business process automation.
 - [Northflank](https://northflank.com/) `alive` — developer platform for deploying any project, on Northflank's cloud or yours.
 - [Noust](https://noust.dev) `alive` — deploys web apps to your own Linux servers as systemd units behind nginx, with health-checked releases, instant rollback and one console for many servers; Docker optional (AGPL-3.0).
