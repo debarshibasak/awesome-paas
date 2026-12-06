@@ -69,6 +69,7 @@ Following providers and products are listed in alphabetical order.
 - [lavela](https://console.lavela.dev/) `alive` — deploy service for AI agents (beta): ship a GitHub repo to a live server from chat through a remote MCP server or the web console, with managed Postgres, cron, a custom domain you already own, and prepaid usage with no subscription.
 - [Light Cloud](https://light-cloud.com) `alive` — deploy static sites, containers and APIs from Git, the CLI or a coding agent (MCP server), with managed Postgres and MySQL; free plan with $1 of usage a month and no card.
 - [Linode (Akamai Cloud)](https://www.linode.com) `alive` — Akamai's developer cloud with managed Kubernetes, databases, and compute.
+- [Livops](https://livops.dev) `alive` — Uzbekistan-based PaaS that reads a GitHub repository, works out the framework and deploys on every push: static sites, Telegram bots, workers, cron jobs and server apps, with managed PostgreSQL, object storage, custom domains with automatic HTTPS and a remote MCP server for coding agents; static sites are free, the rest is paid in credits bought through Payme or Click.
 - [MicroCloud](https://canonical.com/microcloud) `alive` — Canonical's lightweight, automated open source cloud platform.
 - [Mogenius](https://mogenius.com) `alive` — cloud-native development platform built on Kubernetes.
 - [MoodLensAI](https://moodlensai.com) `alive` — managed hosting for apps deployed from GitHub and one-click apps like n8n and WordPress, with zero-downtime releases, free SSL and daily backups on fixed plans from $5/month.
