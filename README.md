@@ -254,3 +254,4 @@ Following providers and products are listed in alphabetical order.
 - [Sourcelair](https://ide.sourcelair.com/home) `alive` — online IDE supporting 25+ languages with Git, GitHub, and Heroku integration.
 - [Stackblitz](https://stackblitz.com/) `alive` — instant in-browser dev environments powered by WebContainers.
 - [Tale](https://tale.dev/) `alive` — open-source project workspace that runs configured coding agents in persistent sandboxes, with shared tasks and deliverable review; self-hosted or managed.
+- [Yunqi Remote Dev Desktop](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_awesomepaas) `alive` — cloud Windows desktop with a dedicated fixed IP and AI coding tools (Codex CLI, Gemini CLI, Cursor, VS Code) preinstalled, reachable from the browser or any RDP client so agent sessions keep running after you disconnect; 6-hour free trial.
