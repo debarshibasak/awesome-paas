@@ -189,6 +189,7 @@ Following providers and products are listed in alphabetical order.
 - [Hephy](https://web.teamhephy.com/) `defunct` — site offline; community-maintained successor to Deis is no longer reachable.
 - [Hosbah](https://hosbah.com) `alive` — open-source (AGPL-3.0) server management and app hosting: bring your own servers or Proxmox, git deploys with zero downtime, databases, backups and tunnels.
 - [Humanitec](https://humanitec.com/) `alive` — Internal Developer Platform for the enterprise.
+- [Ingrest](https://ingrest.com) `alive` — self-hosted server panel for Debian and Ubuntu: git deploys of Docker apps, sites on nginx, PostgreSQL and backups, with vulnerability scans and updates under health checks and rollback; one Go binary, several servers from one panel (AGPL-3.0).
 - [Jokku](https://jokku.dev) `alive` — self-hosted PaaS with Dokku's commands and git push deploys; runs each app instance in a Firecracker microVM, across a cluster.
 - [JustDeploy](https://github.com/cchalop1/JustDeploy) `alive` — PaaS tool designed to simplify the lives of developers, deploy applications to own servers in just one click.
 - [Kamal](https://kamal-deploy.org) `alive` — deploy web apps anywhere from bare metal to cloud VMs (by 37signals).
