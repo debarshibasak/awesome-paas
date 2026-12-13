@@ -23,6 +23,7 @@ Following providers and products are listed in alphabetical order.
 - [Adios](https://www.adios.dev/) `alive` — AI app development and hosting platform with ai workspaces, previews, logs, and health-checked production deployments.
 - [Acquia Cloud](https://www.acquia.com) `alive` — Drupal-focused cloud platform for digital experiences.
 - [Airlok](https://www.airlok.ru) `alive` — Russia-based PaaS for AI-built apps: deploys sites, Telegram bots and backends from GitHub or a local folder, with managed Postgres; can also manage your own VPS.
+- [Alplink](https://alplink.eu) `alive` — managed hosting for Odoo Community, Matomo and WordPress, each on a virtual machine of its own in Germany or Finland, run by an Estonian company; flat monthly prices before VAT (WordPress €24.90, Odoo €39.90 for unlimited users, Matomo €89).
 - [ApexWeave](https://apexweave.com) `alive` — Heroku-style PaaS with git push deploys, managed databases, and WordPress hosting; 14-day free trial, no credit card required.
 - [AppLaunch](https://applaunch.org/docker-hosting) `alive` — managed Docker Compose platform with GitHub auto-deploy, persistent volumes, public ports, custom domains, logs, and backups.
 - [Appliku](https://appliku.com) `alive` — modern application deployment platform; deploy unlimited apps and databases for one monthly price via git push.
