@@ -56,6 +56,7 @@ Following providers and products are listed in alphabetical order.
 - [Fly.io](https://fly.io) `alive` — global app platform that runs your code close to users.
 - [fortrabbit](https://www.fortrabbit.com) `alive` — PHP as a Service, since 2012, from Germany, two data centers, runs on AWS.
 - [France Nuage](https://france-nuage.fr) `alive` — Sovereign open-source cloud (SSPL-1.0) hosted 100% in France; managed open-source apps and S3 object storage.
+- [Fransys](https://www.fransys.cloud) `alive` — French PaaS deploying standard Kubernetes onto European clouds (Scaleway, OVHcloud, Hetzner, Outscale) at public provider rates with no server margin, euro budget ceiling, and an MCP server with human approval airlock for AI coding agents.
 - [Genezio](https://genezio.com) `defunct` — The public deployment platform closed; genezio.com now offers an AI visibility and GEO platform.
 - [Google Cloud AppEngine](https://cloud.google.com/appengine) `alive` — fully managed serverless platform for web and mobile backends.
 - [Google Cloud Run](https://cloud.google.com/run) `alive` — fully managed platform for containerized apps in any language.
