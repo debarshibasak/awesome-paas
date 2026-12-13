@@ -125,6 +125,7 @@ Following providers and products are listed in alphabetical order.
 - [Buddy.Works](https://buddy.works) `alive` — sandbox VMs for AI coding agents with app hosting, git repositories, and CI/CD workflows; accessible via REST API, MCP server, and the bdy CLI.
 - [CloudGPU](https://cloudgpu.app) `alive` — RTX 4090/5090 GPU instances for AI training and inference, an OpenAI-compatible API for open models, and an open-source MCP server that lets agents rent, use and release GPUs.
 - [Daytona](https://www.daytona.io/) `alive` — secure infrastructure for running AI-generated code with 90ms environment creation and stateful operations.
+- [Depot Sandboxes](https://depot.dev/products/sandboxes) `alive` - isolated Linux microVMs on x86-64 or ARM64 for running code, tests, and agents, with Docker inside; created and controlled from a Node.js SDK.
 - [E2B](https://e2b.dev/) `alive` — secure computers/sandboxes for AI agents; used by 88% of Fortune 100 companies.
 - [koigrid Sandboxes](https://koigrid.com/sandboxes) `alive` — Firecracker microVMs and one-shot sandboxes for AI agents: pause with memory, fork, snapshots, billed per second; driven by API, CLI or MCP.
 - [Lizard Sandboxes](https://lizard.build/sandboxes) `alive` — Firecracker microVM sandboxes for AI agents, each with its own kernel, driven by the Lizard CLI, an SDK or an MCP server, with templates for Claude Code and Codex; pause, snapshots and forks keep files; billed per second (Small, 2 vCPU and 4 GB, is $0.0162 an hour); Pro is $19 a month with $19 of usage included.
