@@ -118,6 +118,7 @@ Following providers and products are listed in alphabetical order.
 - [Apidly](https://apidly.com) `alive` — AI developer platform to build, deploy and serve AI: GPU servers and ready-made templates, billed by the second from prepaid credit.
 - [Beam Cloud](https://www.beam.cloud/) `alive` — AI infrastructure for sandboxes, inference, and training with ultrafast boot times and instant autoscaling.
 - [boxd](https://boxd.sh) `alive` — composable computers for devs and agents: real hardware-isolated Linux VMs in the cloud; compose one, then spin up as many as you need.
+- [briq](https://briq.cloud) `alive` — cloud sandboxes and services for agents: Firecracker microVMs running Postgres, Redis or any OCI image, billed per second and hosted in the EU by default; CLI, REST API and MCP server.
 - [Buddy.Works](https://buddy.works) `alive` — sandbox VMs for AI coding agents with app hosting, git repositories, and CI/CD workflows; accessible via REST API, MCP server, and the bdy CLI.
 - [CloudGPU](https://cloudgpu.app) `alive` — RTX 4090/5090 GPU instances for AI training and inference, an OpenAI-compatible API for open models, and an open-source MCP server that lets agents rent, use and release GPUs.
 - [Daytona](https://www.daytona.io/) `alive` — secure infrastructure for running AI-generated code with 90ms environment creation and stateful operations.
