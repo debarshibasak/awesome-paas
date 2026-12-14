@@ -75,6 +75,7 @@ Following providers and products are listed in alphabetical order.
 - [MicroCloud](https://canonical.com/microcloud) `alive` — Canonical's lightweight, automated open source cloud platform.
 - [Mogenius](https://mogenius.com) `alive` — cloud-native development platform built on Kubernetes.
 - [MoodLensAI](https://moodlensai.com) `alive` — managed hosting for apps deployed from GitHub and one-click apps like n8n and WordPress, with zero-downtime releases, free SSL and daily backups on fixed plans from $5/month.
+- [Nettipoika Studio](https://studio.nettipoika.fi/en/) `alive` — managed hosting in Europe for small websites and web apps (static, Go, Django with PostgreSQL), built and deployed by conversation or from your own AI agent over MCP, with previews, version history and rollback.
 - [Nhost](https://nhost.io) `alive` — managed backend for agentic apps: Postgres, GraphQL, auth, storage, functions and an MCP server for AI agents; open source and self-hostable.
 - [Nife](https://nife.io/) `alive` — application platform for deploying and operating workloads across public cloud, edge, Kubernetes, bare metal, and private infrastructure from one control plane.
 - [NodeRings](https://noderings.com) `alive` — marketplace for VPS providers: compare, order and manage VPS from independent hosts, with hosted DNS, an API, a Terraform provider and an MCP server.
