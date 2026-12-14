@@ -222,6 +222,7 @@ Following providers and products are listed in alphabetical order.
 - [Porter](https://porter.run) `alive` — deploys apps effortlessly to your own AWS, GCP, or Azure account; SOC 2 & HIPAA compliant with autoscaling.
 - [Qovery](https://www.qovery.com/) `alive` — Kubernetes management platform (also listed under PaaS).
 - [Setops](https://www.setops.co/) `defunct` — site offline.
+- [Shipsho](https://shipsho.com) `alive` — push-to-deploy on your own servers: connect any VPS with one command, then deploy from GitHub, GitLab or Gitea with managed Postgres/MySQL/Valkey, encrypted backups, automatic HTTPS, PR previews and 190+ one-click apps; app traffic never passes through Shipsho.
 - [Skaffold](https://skaffold.dev/) `alive` — fast, repeatable, simple workflow for Kubernetes development.
 - [Spacecloud](https://space-cloud.io/) `alive` — instant realtime APIs for serverless apps.
 - [Spaceship / Shipmate](https://shipmate.run/) `alive` — one-click code launcher.
