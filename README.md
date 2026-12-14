@@ -129,7 +129,7 @@ Following providers and products are listed in alphabetical order.
 - [E2B](https://e2b.dev/) `alive` — secure computers/sandboxes for AI agents; used by 88% of Fortune 100 companies.
 - [koigrid Sandboxes](https://koigrid.com/sandboxes) `alive` — Firecracker microVMs and one-shot sandboxes for AI agents: pause with memory, fork, snapshots, billed per second; driven by API, CLI or MCP.
 - [Lizard Sandboxes](https://lizard.build/sandboxes) `alive` — Firecracker microVM sandboxes for AI agents, each with its own kernel, driven by the Lizard CLI, an SDK or an MCP server, with templates for Claude Code and Codex; pause, snapshots and forks keep files; billed per second (Small, 2 vCPU and 4 GB, is $0.0162 an hour); Pro is $19 a month with $19 of usage included.
-- [LumiCloud](https://lumicloud.ai) `alive` — Firecracker microVM sandboxes for AI agents in Singapore, compatible with E2B's SDKs (set `E2B_DOMAIN`); pause with memory, snapshots, billed per second; remote MCP server.
+- [LumiCage](https://lumicage.com) `alive` — Firecracker microVM sandboxes for AI agents in Singapore, compatible with E2B's SDKs (set `E2B_DOMAIN`); pause with memory, snapshots, billed per second; remote MCP server.
 - [Modal](https://modal.com) `alive` — serverless platform for AI and data teams.
 - [QIT](https://qit.energy) `alive` — GPU containers. Built for AI; AI Model API plus serverless/reserved GPUs (QIT Pods).
 - [Ravion](https://www.ravion.com/) `alive` — Vercel-like experience in your own AWS account for agents and humans; manage and monitor Terraform resources, builds, and deploys in one place.
