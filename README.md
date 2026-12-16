@@ -62,6 +62,7 @@ Following providers and products are listed in alphabetical order.
 - [Google Cloud AppEngine](https://cloud.google.com/appengine) `alive` — fully managed serverless platform for web and mobile backends.
 - [Google Cloud Run](https://cloud.google.com/run) `alive` — fully managed platform for containerized apps in any language.
 - [Granite](https://granite.so) `alive` — deploy apps, managed databases, and S3-compatible storage from source or Docker images; built-in container registry and unlimited team seats on every plan; formerly NoVPS, from $9/mo.
+- [Helm7](https://www.helm7.com) `alive` — app platform that runs one app's whole stack from git, with Postgres 18 and pgvector, and dry runs that show what would change and its monthly cost before anything is applied; 72-hour free trial with no card, Builder from $12 a month.
 - [Heroku](https://www.heroku.com) `alive` — original cloud application platform, acquired by Salesforce.
 - [Hostim.dev](https://hostim.dev/) `alive` — EU container hosting on Kubernetes in Germany: deploy Docker images, Compose files or Git repos, with managed Postgres, MySQL, Redis and volumes, HTTPS and logs. Flat prices from €2.50/month per app; each project gets free small databases and a 1 GB volume; 5-day trial, no card needed.
 - [IBM Cloud Code Engine](https://cloud.ibm.com/codeengine) `alive` — fully managed serverless platform on IBM Cloud.
