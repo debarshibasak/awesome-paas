@@ -39,6 +39,7 @@ Following providers and products are listed in alphabetical order.
 - [Cloady](https://cloady.com) `alive` — cloud application platform for deploying apps and databases from GitHub, Docker images, or uploaded projects, with automatic HTTPS and capacity-based pricing; free tier available.
 - [Cloud 66](https://www.cloud66.com/) `alive` — DevOps platform that deploys applications to any cloud provider or your own servers.
 - [Cloudways](https://www.cloudways.com) `alive` — managed cloud hosting across major cloud providers.
+- [Codara Cloud](https://codaracloud.com/) `alive` — managed hosting for web apps, APIs, databases and scheduled jobs on one monthly plan.
 - [Coherence](https://www.withcoherence.com/?ref=awesome-paas) `defunct` — site offline; product was a PaaS in your own AWS or GCP account.
 - [Convox](https://www.convox.com/) `alive` — multi-cloud PaaS with consistent deployment workflows.
 - [Cyclic](https://www.cyclic.sh/) `defunct` — Shut down in May 2024; the official announcement scheduled all usage to end on May 31, 2024.
