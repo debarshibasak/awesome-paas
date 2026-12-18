@@ -68,6 +68,7 @@ Following providers and products are listed in alphabetical order.
 - [InstaPods](https://instapods.com) `alive` — one-command deploys for AI-built apps; $3/mo after 7-day free trial.
 - [koigrid](https://koigrid.com) `alive` — deploy apps from Git or Docker plus managed HA Postgres, Valkey cache, S3-compatible storage and cron jobs, priced per reserved GB of RAM with no egress fees; full REST API, CLI and remote MCP server.
 - [Koyeb](https://www.koyeb.com) `alive` — high-performance infrastructure for APIs, inference, and databases across CPUs, GPUs, and accelerators.
+- [Krut AI](https://krut.ai) `alive` — AI app development and hosting platform: describe an app in plain English and it builds and publishes a full-stack Next.js app with Google sign-in and PostgreSQL, with HTTPS on a krut.ai address or your own domain; the free plan includes one published app on a custom domain.
 - [lavela](https://console.lavela.dev/) `alive` — deploy service for AI agents (beta): ship a GitHub repo to a live server from chat through a remote MCP server or the web console, with managed Postgres, cron, a custom domain you already own, and prepaid usage with no subscription.
 - [Light Cloud](https://light-cloud.com) `alive` — deploy static sites, containers and APIs from Git, the CLI or a coding agent (MCP server), with managed Postgres and MySQL; free plan with $1 of usage a month and no card.
 - [Linode (Akamai Cloud)](https://www.linode.com) `alive` — Akamai's developer cloud with managed Kubernetes, databases, and compute.
