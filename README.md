@@ -43,6 +43,7 @@ Following providers and products are listed in alphabetical order.
 - [Convox](https://www.convox.com/) `alive` — multi-cloud PaaS with consistent deployment workflows.
 - [Cyclic](https://www.cyclic.sh/) `defunct` — Shut down in May 2024; the official announcement scheduled all usage to end on May 31, 2024.
 - [Dada Cloud](https://cloud.dada-tuda.ru) `alive` — Russia-based PaaS with git push deploys, managed PostgreSQL, custom domains with automatic TLS, monitoring, and one-click rollback; free plan, data hosted in Russia.
+- [Deployka](https://deployka.dev) `alive` — managed hosting for Telegram bots and small Python/Node.js apps: deploy a ZIP or GitHub repo, set ENV, get HTTPS, logs and a persistent /data disk; Dockerfile supported; free Nano tier for testing.
 - [DeployHQ](https://www.deployhq.com) `alive` — Git-based deployment automation that deploys from GitHub, GitLab, or Bitbucket to servers via SSH/SFTP/S3 with build pipelines and one-click rollback.
 - [Digitalocean App Platform](https://www.digitalocean.com/products/app-platform) `alive` — DigitalOcean's managed PaaS for building, deploying, and scaling apps.
 - [DigitalOcean Functions](https://www.digitalocean.com/products/functions) `alive` — DigitalOcean's serverless functions platform.
