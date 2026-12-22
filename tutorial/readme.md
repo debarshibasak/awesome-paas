@@ -4,7 +4,7 @@ This directory will collect step-by-step tutorials on how to use the platforms l
 
 ## Available tutorials
 
-No tutorials have been added yet. New guides will be linked here as they are contributed.
+- [Coolify and Dokploy: measure the idle footprint on a fresh VPS](coolify-dokploy-idle-footprint.md)
 
 ## Adding a tutorial
 
