@@ -169,6 +169,7 @@ Following providers and products are listed in alphabetical order.
 
 #### Self-Hosted PaaS or PaaS emulated
 
+- [1ClickOps](https://www.1clickops.com/developers) `alive` — deploys Git repos, Dockerfiles and 188 ready-made apps to a server you rent, through an agent that keeps no SSH key with the provider; HTTPS, previews, rollback and daily backups. Closed source, from $5/month per server.
 - [Akamai App Platform (formerly Otomi)](https://otomi.io/) `alive` — Kubernetes app platform; now part of Akamai.
 - [Alien](https://alien.dev/) `alive` — deploys and operates software in customers' AWS, Google Cloud, Azure and on-prem environments; updates, logs and remote commands go over an outbound-only connection.
 - [Apinfra](https://github.com/uservseatb/apinfra) `alive` — lightweight GitOps agent to deploy Docker Compose projects on a single server with automatic Nginx reverse proxy and free SSL.
