@@ -175,6 +175,7 @@ Following providers and products are listed in alphabetical order.
 - [Appaloft](https://github.com/nichenqin/appaloft) `defunct` — project no longer active; was an open-source Railway alternative: deploy a folder to a URL with `appaloft up` (git optional) on servers you control, plus `appaloft setup agent` for Cursor/OpenCode.
 - [Argonaut](https://argonaut.dev/) `defunct` — argonaut.dev now serves WarpBuild; the original Argonaut platform is no longer operating.
 - [Azure Krustlet](https://krustlet.dev/) `defunct` — Kubernetes Kubelet in Rust for running WebAssembly modules; the README states the project is no longer actively maintained and maintainers have moved on (last commit Oct 2023).
+- [BinDock](https://github.com/adambaylin21/BinDock) `alive` — no-Docker mini-PaaS for small VPS: one Rust binary with a web panel, per-app systemd sandboxing, health-gated rollback deploys, encrypted secrets, scoped tokens and zip dependency packs.
 - [BoltOps](https://www.boltops.com/) `alive` — DevOps-as-a-service.
 - [Canine](https://canine.sh/) `alive` — open source PaaS for Kubernetes; Heroku simplicity with Kubernetes power.
 - [Caprover](https://caprover.com/) `alive` — scalable, free, self-hosted PaaS.
