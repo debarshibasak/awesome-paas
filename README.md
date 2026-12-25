@@ -202,7 +202,7 @@ Following providers and products are listed in alphabetical order.
 - [Kamal](https://kamal-deploy.org) `alive` — deploy web apps anywhere from bare metal to cloud VMs (by 37signals).
 - [Knative](https://knative.dev/docs/) `alive` — Kubernetes-based platform for serverless workloads.
 - [Komodor](https://komodor.com/) `alive` — autonomous AI SRE platform for Kubernetes.
-- [Kubeless](https://kubeless.io/) `defunct` — Kubernetes-native serverless framework; the repository was archived on December 15, 2021 and is no longer maintained.
+- [Kubeless](https://github.com/vmware-archive/kubeless) `defunct` — Kubernetes-native serverless framework; the repository was archived on December 15, 2021 and is no longer maintained.
 - [Kubernetes](https://kubernetes.io/) `alive` — production-grade container orchestration.
 - [Kubero](https://github.com/kubero-dev/kubero) `alive` — free, self-hosted PaaS alternative running on Kubernetes.
 - [Levelrail](https://levelrail.com) `alive` — lightweight, open source, self-hosted deployment platform in one Go binary (about 200 MB RAM): git push to your own servers with automatic HTTPS, rollbacks and built-in metrics and logs.
