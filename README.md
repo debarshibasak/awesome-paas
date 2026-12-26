@@ -44,6 +44,7 @@ Following providers and products are listed in alphabetical order.
 - [Cyclic](https://www.cyclic.sh/) `defunct` — Shut down in May 2024; the official announcement scheduled all usage to end on May 31, 2024.
 - [Dada Cloud](https://cloud.dada-tuda.ru) `alive` — Russia-based PaaS with git push deploys, managed PostgreSQL, custom domains with automatic TLS, monitoring, and one-click rollback; free plan, data hosted in Russia.
 - [DeployHQ](https://www.deployhq.com) `alive` — Git-based deployment automation that deploys from GitHub, GitLab, or Bitbucket to servers via SSH/SFTP/S3 with build pipelines and one-click rollback.
+- [DeployVera](https://deployvera.com) `alive`: managed container hosting from Git with PostgreSQL and fixed monthly plans; restricted free plan (one app, no custom domain), no credit card required.
 - [Digitalocean App Platform](https://www.digitalocean.com/products/app-platform) `alive` — DigitalOcean's managed PaaS for building, deploying, and scaling apps.
 - [DigitalOcean Functions](https://www.digitalocean.com/products/functions) `alive` — DigitalOcean's serverless functions platform.
 - [Diploi](https://diploi.com/) `alive` — cloud development environments with one-click hosting; no manual server configuration.
