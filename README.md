@@ -178,6 +178,7 @@ Following providers and products are listed in alphabetical order.
 - [BoltOps](https://www.boltops.com/) `alive` — DevOps-as-a-service.
 - [Canine](https://canine.sh/) `alive` — open source PaaS for Kubernetes; Heroku simplicity with Kubernetes power.
 - [Caprover](https://caprover.com/) `alive` — scalable, free, self-hosted PaaS.
+- [Changeover](https://github.com/upWatchly/changeover) `alive` — deploy Docker Compose services behind Traefik on one host and roll back grouped releases.
 - [Cloud Foundry](https://www.cloudfoundry.org/) `alive` — open source platform for cloud-native application development.
 - [Cloud in a Bottle](https://cloudinabottle.org/) `alive` — deploy apps from Git repos as rootless Podman containers on a server you control, with per-app subdomains and custom TCP/UDP ports.
 - [Coolify](https://coolify.io/) `alive` — self-hosting platform; open-source alternative to Heroku for apps, databases, and 280+ services.
