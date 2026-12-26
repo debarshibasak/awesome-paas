@@ -132,6 +132,7 @@ Following providers and products are listed in alphabetical order.
 - [LumiCloud](https://lumicloud.ai) `alive` — Firecracker microVM sandboxes for AI agents in Singapore, compatible with E2B's SDKs (set `E2B_DOMAIN`); pause with memory, snapshots, billed per second; remote MCP server.
 - [Modal](https://modal.com) `alive` — serverless platform for AI and data teams.
 - [QIT](https://qit.energy) `alive` — GPU containers. Built for AI; AI Model API plus serverless/reserved GPUs (QIT Pods).
+- [Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes) `alive` — Linux microVMs for AI agents that start in about 0.5 s, billed to the millisecond; pause and resume in about 0.5 s with memory kept, snapshots, outbound network rules and approvals for risky commands; TypeScript and Python SDKs and a remote MCP server.
 - [Ravion](https://www.ravion.com/) `alive` — Vercel-like experience in your own AWS account for agents and humans; manage and monitor Terraform resources, builds, and deploys in one place.
 - [Runloop](https://www.runloop.ai/) `alive` — AI agent accelerator with secure code sandboxes and evaluations for production agents.
 - [RunPod](https://www.runpod.io) `alive` — GPU cloud for AI training and inference workloads.
