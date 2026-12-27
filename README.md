@@ -113,6 +113,7 @@ Following providers and products are listed in alphabetical order.
 - [Zenifra](https://www.zenifra.com/en) `alive` — Brazilian PaaS: deploy from GitHub, Forgejo or a Docker image with managed PostgreSQL, Valkey and RabbitMQ on servers in Brazil, billed in BRL.
 - [Zerops](https://zerops.io) `alive` — bare-metal developer cloud with full Linux containers, hardware-only pricing, and managed databases on project-private networking.
 - [Zimki](https://www.slideshare.net/swardley/zimki-2006) `defunct` — historical; one of the original platform-as-a-service offerings, from Canon.
+- [Zipline](https://zipline.fast) `alive` — runs GitHub Actions jobs on managed Linux machines, each job in its own new VM with 2 to 64 vCPU; billed by the millisecond at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners, with 12,000 vCPU-minutes free every month.
 
 #### Sandboxes and Harnesses
 
