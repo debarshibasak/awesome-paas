@@ -189,7 +189,7 @@ A reachable page alone does not establish that its original service still operat
 | [Kamal](https://kamal-deploy.org) | `alive` | Website available with relevant product content. |
 | [Knative](https://knative.dev/docs/) | `alive` | Website available with relevant product content. |
 | [Komodor](https://komodor.com/) | `alive` | Website available with relevant product content. |
-| [Kubeless](https://kubeless.io/) | `defunct` | Official repository archived December 15, 2021 and explicitly unmaintained. [Evidence](https://github.com/vmware-archive/kubeless). |
+| [Kubeless](https://github.com/vmware-archive/kubeless) | `defunct` | Official repository archived December 15, 2021 and explicitly unmaintained. [Evidence](https://github.com/vmware-archive/kubeless). |
 | [Kubernetes](https://kubernetes.io/) | `alive` | Website available with relevant product content. |
 | [Kubero](https://github.com/kubero-dev/kubero) | `alive` | Project repository available; no explicit retirement notice observed. |
 | [Linx](https://linx.software) | `alive` | Website available with relevant product content. |
