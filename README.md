@@ -29,30 +29,34 @@ Following providers and products are listed in alphabetical order.
 - [Appliku](https://appliku.com) `alive` — modern application deployment platform; deploy unlimited apps and databases for one monthly price via git push.
 - [apply.build](https://apply.build) `alive` — European PaaS with WAF, vulnerability scanning, metrics, and logs included in every plan.
 - [Aptible](https://www.aptible.com/) `alive` — secure, HITRUST R2 certified cloud infrastructure for digital health teams.
+- [Automatio](https://automatio.ai/) `alive` — AI agent that builds a web app or site from a plain-language description and publishes it on an automatio.site address; custom domains and databases on paid plans.
 - [AW3 Host](https://aw3.host) `alive` — multi-cloud deployment control plane: deploy to AWS, Google Cloud, Azure, Cloudflare, Fly.io, Railway, Render, DigitalOcean, Kubernetes and more from one dashboard, REST API or MCP server, with automatic rollback when post-deploy health checks fail.
 - [AWS App Runner](https://aws.amazon.com/apprunner) `alive` — managed container service that deploys directly from source code or container images.
 - [AWS ECS](https://aws.amazon.com/ecs) `alive` — Amazon's fully managed container orchestration service.
 - [AZIN](https://azin.run) `defunct` — repurposed; azin.run now redirects to boxd.sh (the same team's cloud VM product), and the git-push deploy into your own GCP, AWS, or Azure account is no longer offered.
 - [Back4app Web Deployment](https://www.back4app.com/web-deployment-platform) `alive` — deploy full-stack web apps from GitHub on managed, secure infrastructure.
-- [blitz.cloud](https://blitz.cloud) `alive` - EU-hosted PaaS that deploys apps from GitHub, Docker images or an uploaded folder, with managed PostgreSQL, MariaDB and Redis, custom domains, nightly backups and a store of ready-made apps; free plan, Pro from 7 EUR/month.
+- [blitz.cloud](https://blitz.cloud) `alive` - EU-hosted PaaS that deploys apps from GitHub, Docker images or an uploaded folder, with managed PostgreSQL, MariaDB and Redis, custom domains, nightly backups and a store of ready-made apps; free plan, Pro 9 EUR/month.
 - [Clever Cloud](https://www.clever-cloud.com/) `alive` — French PaaS to host, deploy, and maintain applications at a controlled cost.
 - [Cloady](https://cloady.com) `alive` — cloud application platform for deploying apps and databases from GitHub, Docker images, or uploaded projects, with automatic HTTPS and capacity-based pricing; free tier available.
 - [Cloud 66](https://www.cloud66.com/) `alive` — DevOps platform that deploys applications to any cloud provider or your own servers.
 - [Cloudways](https://www.cloudways.com) `alive` — managed cloud hosting across major cloud providers.
+- [Codara Cloud](https://codaracloud.com/) `alive` — managed hosting for web apps, APIs, databases and scheduled jobs on one monthly plan.
 - [Coherence](https://www.withcoherence.com/?ref=awesome-paas) `defunct` — site offline; product was a PaaS in your own AWS or GCP account.
 - [Convox](https://www.convox.com/) `alive` — multi-cloud PaaS with consistent deployment workflows.
 - [Cyclic](https://www.cyclic.sh/) `defunct` — Shut down in May 2024; the official announcement scheduled all usage to end on May 31, 2024.
 - [Dada Cloud](https://cloud.dada-tuda.ru) `alive` — Russia-based PaaS with git push deploys, managed PostgreSQL, custom domains with automatic TLS, monitoring, and one-click rollback; free plan, data hosted in Russia.
 - [DeployHQ](https://www.deployhq.com) `alive` — Git-based deployment automation that deploys from GitHub, GitLab, or Bitbucket to servers via SSH/SFTP/S3 with build pipelines and one-click rollback.
+- [DeployVera](https://deployvera.com) `alive`: managed container hosting from Git with PostgreSQL and fixed monthly plans; restricted free plan (one app, no custom domain), no credit card required.
 - [Digitalocean App Platform](https://www.digitalocean.com/products/app-platform) `alive` — DigitalOcean's managed PaaS for building, deploying, and scaling apps.
 - [DigitalOcean Functions](https://www.digitalocean.com/products/functions) `alive` — DigitalOcean's serverless functions platform.
 - [Diploi](https://diploi.com/) `alive` — cloud development environments with one-click hosting; no manual server configuration.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) `alive` — open source autonomous pentest engine (GPL-3.0): AD + Kubernetes + web, evidence trail on every finding, runs on local or hosted models.
+- [Dorca Cloud](https://dorca.dev) `alive` — German PaaS, deploy apps from your terminal, Git, SDK or MCP to a live URL in ~3 minutes; no Git or Kubernetes required, EU data residency / GDPR; from €6/mo, starting credit, no card required.
 - [DormHost](https://dormhost.dev) `alive`: Heroku-style git push deploys for student and hobby projects; Node.js, Python, Go, Java, Ruby, PHP, .NET, or a Dockerfile, with MongoDB/PostgreSQL/MySQL on the same machine, 30-day free trial, sleeps when idle and wakes in ~300ms.
 - [dotCloud](https://www.docker.com/docker-news-and-press/dotcloud-inc-now-docker-inc) `defunct` — historical; dotCloud became Docker, Inc.
 - [Engine Yard](https://www.engineyard.com) `alive` — managed cloud platform for Ruby on Rails and modern web apps.
 - [ESN Hosting](https://esnoffical.com) `alive` — managed hosting for Discord and Telegram bots, small apps and game servers on a Pterodactyl panel; Python, Node.js, Java, Go and more, with one-click bot templates. From $0.50/month (256 MB), billed monthly or yearly.
-- [Eurobase Cloud](https://eurobase.dev/) `alive` — European PaaS: deploy web apps from GitHub, yourself or with your coding agent.
+- [Eurobase Cloud](https://eurobase.dev/) `alive` — European PaaS for Workers, containers and functions, with databases, object storage and AI agent sandboxes.
 - [Flightcontrol (now Ravion)](https://www.ravion.com?ref=awesome-paas) `alive` — Vercel-like PaaS that deploys directly to your own AWS account; no black box, lock-in, or AWS markups.
 - [Fly.io](https://fly.io) `alive` — global app platform that runs your code close to users.
 - [fortrabbit](https://www.fortrabbit.com) `alive` — PHP as a Service, since 2012, from Germany, two data centers, runs on AWS.
@@ -62,12 +66,15 @@ Following providers and products are listed in alphabetical order.
 - [Google Cloud AppEngine](https://cloud.google.com/appengine) `alive` — fully managed serverless platform for web and mobile backends.
 - [Google Cloud Run](https://cloud.google.com/run) `alive` — fully managed platform for containerized apps in any language.
 - [Granite](https://granite.so) `alive` — deploy apps, managed databases, and S3-compatible storage from source or Docker images; built-in container registry and unlimited team seats on every plan; formerly NoVPS, from $9/mo.
+- [Helm7](https://www.helm7.com) `alive` — app platform that runs one app's whole stack from git, with Postgres 18 and pgvector, and dry runs that show what would change and its monthly cost before anything is applied; 72-hour free trial with no card, Builder from $12 a month.
 - [Heroku](https://www.heroku.com) `alive` — original cloud application platform, acquired by Salesforce.
 - [Hostim.dev](https://hostim.dev/) `alive` — EU container hosting on Kubernetes in Germany: deploy Docker images, Compose files or Git repos, with managed Postgres, MySQL, Redis and volumes, HTTPS and logs. Flat prices from €2.50/month per app; each project gets free small databases and a 1 GB volume; 5-day trial, no card needed.
 - [IBM Cloud Code Engine](https://cloud.ibm.com/codeengine) `alive` — fully managed serverless platform on IBM Cloud.
+- [Inquir Compute](https://inquir.org/en/) `alive` — PaaS for deploying containerized applications and serverless functions, with private PostgreSQL and Redis services, release previews and rollback, and deployment via the web console, CLI or MCP; prepaid usage-based billing.
 - [InstaPods](https://instapods.com) `alive` — one-command deploys for AI-built apps; $3/mo after 7-day free trial.
 - [koigrid](https://koigrid.com) `alive` — deploy apps from Git or Docker plus managed HA Postgres, Valkey cache, S3-compatible storage and cron jobs, priced per reserved GB of RAM with no egress fees; full REST API, CLI and remote MCP server.
 - [Koyeb](https://www.koyeb.com) `alive` — high-performance infrastructure for APIs, inference, and databases across CPUs, GPUs, and accelerators.
+- [Krut AI](https://krut.ai) `alive` — AI app development and hosting platform: describe an app in plain English and it builds and publishes a full-stack Next.js app with Google sign-in and PostgreSQL, with HTTPS on a krut.ai address or your own domain; the free plan includes one published app on a custom domain.
 - [lavela](https://console.lavela.dev/) `alive` — deploy service for AI agents (beta): ship a GitHub repo to a live server from chat through a remote MCP server or the web console, with managed Postgres, cron, a custom domain you already own, and prepaid usage with no subscription.
 - [Light Cloud](https://light-cloud.com) `alive` — deploy static sites, containers and APIs from Git, the CLI or a coding agent (MCP server), with managed Postgres and MySQL; free plan with $1 of usage a month and no card.
 - [Linode (Akamai Cloud)](https://www.linode.com) `alive` — Akamai's developer cloud with managed Kubernetes, databases, and compute.
@@ -75,6 +82,7 @@ Following providers and products are listed in alphabetical order.
 - [MicroCloud](https://canonical.com/microcloud) `alive` — Canonical's lightweight, automated open source cloud platform.
 - [Mogenius](https://mogenius.com) `alive` — cloud-native development platform built on Kubernetes.
 - [MoodLensAI](https://moodlensai.com) `alive` — managed hosting for apps deployed from GitHub and one-click apps like n8n and WordPress, with zero-downtime releases, free SSL and daily backups on fixed plans from $5/month.
+- [Nettipoika Studio](https://studio.nettipoika.fi/en/) `alive` — managed hosting in Europe for small websites and web apps (static, Go, Django with PostgreSQL), built and deployed by conversation or from your own AI agent over MCP, with previews, version history and rollback.
 - [Nhost](https://nhost.io) `alive` — managed backend for agentic apps: Postgres, GraphQL, auth, storage, functions and an MCP server for AI agents; open source and self-hostable.
 - [Nife](https://nife.io/) `alive` — application platform for deploying and operating workloads across public cloud, edge, Kubernetes, bare metal, and private infrastructure from one control plane.
 - [NodeRings](https://noderings.com) `alive` — marketplace for VPS providers: compare, order and manage VPS from independent hosts, with hosted DNS, an API, a Terraform provider and an MCP server.
@@ -82,7 +90,9 @@ Following providers and products are listed in alphabetical order.
 - [Ownkube](https://ownkube.io) `alive` — a cloud for personal software; deploy apps, workers, jobs, managed Postgres and Valkey from your coding agent or GitHub, each on its own HTTPS hostname, on prepaid credit from $5 that never expires.
 - [Pethost](https://pethost.dev/) `alive` — a small cloud for personal projects: runs Docker Compose projects as written, with GitHub deploys, nightly backups and rollbacks, managed from a CLI, a web panel or your coding agent over MCP. From €9.99/month, no fee per project.
 - [PikaPods](https://www.pikapods.com) `alive` — managed hosting for open-source apps (Immich, n8n and many more) with no server setup; prepaid credit billed by the hour, 20% revenue share with app authors where possible. From $1.80/month, with $5 welcome credit.
+- [PlankHot](https://plankhot.xyz) `alive` — small cloud hosting from Japan: free static sites on subdomains (3 sites, 20 MB each, GitHub login, HTTPS), Node.js app hosting from 1 USDT/month with a 3-day trial, and PHP/MariaDB virtual hosting (free first month, then 8 USDT/month, SFTP); paid plans in USDT, no card.
 - [platformOS](https://www.platformos.com/) `alive` — fully managed PaaS with no vendor lock-in or hidden fees.
+- [PlayNHost](https://playnhost.com/node-js-hosting/) `alive` - managed hosting for always-on Node.js and Python apps and Discord and Telegram bots (automatic restart, console, files, SFTP and Git deploys), plus 100+ open-source apps installed for you (Vaultwarden, Nextcloud, Node-RED and more). Node.js plans from US$1.99/month.
 - [Ploi](https://ploi.io) `alive` — server management and site deployment tool.
 - [podway](https://podway.io) `alive` — managed hosting for open-source apps (n8n, Uptime Kuma, Paperless-ngx and more), each in its own pod; snapshot before every upgrade with automatic rollback, and an AI admin you steer from Claude. Start free with one app, no card needed; from $4/month per app.
 - [Prisma](https://www.prisma.io/) `alive`: developer platform for TypeScript apps with managed Postgres, app hosting that scales to zero, and an ORM.
@@ -95,6 +105,7 @@ Following providers and products are listed in alphabetical order.
 - [Sevalla](https://sevalla.com) `alive` — modern application hosting platform from Kinsta.
 - [Simafri App Hosting](https://www.simafri.com/en/app-hosting/) `alive` - managed hosting for Laravel, Symfony and Node.js applications on allocated cores, memory and disk, with no system to administer; deploy over SSH, with Git or from GitHub, MariaDB or PostgreSQL included, security, updates and backups handled by Simafri. From US$9.99 excl. tax per month.
 - [Sliplane.io](https://sliplane.io) `alive` — fully managed Container as a Service platform that simplifies Docker hosting.
+- [SmallRun](https://www.smallrun.app) `alive` — hosting for small web apps written by AI agents: the agent deploys with a CLI or an MCP server, files and SQLite are kept across deploys, and the platform signs people in to private apps; 24-hour trial with no card, then $4/month per app slot.
 - [SnapDeploy](https://snapdeploy.dev) `alive` — Docker container hosting on AWS. Deploy for free, pay only when you need always on.
 - [sota.io](https://sota.io) `alive` — EU-native managed PaaS on Hetzner Germany infrastructure, git-push deploy for any language, managed PostgreSQL 17 included, no US parent/CLOUD Act exposure, from EUR 9/month.
 - [Staxa](https://staxa.dev) `alive` — multi-tenant app hosting for small businesses; each customer gets their own app, database, subdomain and SSL in an isolated Kubernetes namespace, provisioned from a dashboard or an API.
@@ -109,34 +120,41 @@ Following providers and products are listed in alphabetical order.
 - [Varity](https://varity.so) `alive` — cloud for apps, AI agents, virtual machines, GPUs, and self-hosted LLMs; deploy from the CLI, a web portal, or an AI editor over MCP, with the monthly cost shown before you deploy and no bandwidth or egress fees.
 - [VibeKit](https://vibekit.bot/?ref=awesome_awesome-paas) `alive` — AI app building and hosting platform; chat with an agent (web or iOS app) that builds, deploys and maintains your app on a vibekit.bot subdomain or custom domain, with an optional managed Postgres add-on (unrelated to the superagent-ai/vibekit SDK).
 - [Weppa](https://weppa.ai/?utm_source=awesome-paas&utm_campaign=directorios) `alive` — managed hosting operated by your AI agent over MCP: Odoo, n8n, Chatwoot, sites or your own app, with backups, logs and custom domains; start free in Lab, with limits.
+- [Wolkie](https://wolkie.app) `alive` - European sovereign PaaS built in Rust for coding agents and small teams: deploys web apps, APIs, always-on workers, and single files in isolated gVisor sandboxes on EU bare metal and sovereign EU cloud with scale-to-zero, edge access control, managed PostgreSQL, Valkey, and S3, CLI, and a Code Mode MCP server.
 - [Zeabur](https://zeabur.com) `alive` — AI DevOps engineer; an agent that runs your infrastructure while AI writes your code.
 - [Zenifra](https://www.zenifra.com/en) `alive` — Brazilian PaaS: deploy from GitHub, Forgejo or a Docker image with managed PostgreSQL, Valkey and RabbitMQ on servers in Brazil, billed in BRL.
 - [Zerops](https://zerops.io) `alive` — bare-metal developer cloud with full Linux containers, hardware-only pricing, and managed databases on project-private networking.
 - [Zimki](https://www.slideshare.net/swardley/zimki-2006) `defunct` — historical; one of the original platform-as-a-service offerings, from Canon.
+- [Zinn Deploy](https://zinndeploy.com) `alive` — container hosting that AI coding tools can deploy to over MCP; builds Node, Python, PHP and static sites from Git without a Dockerfile, or runs your own Dockerfile or image, and scans the code for leaked keys before each build; one free app that sleeps after 30 minutes without visitors, paid from $4.99/month.
 - [Zipline](https://zipline.fast) `alive` — runs GitHub Actions jobs on managed Linux machines, each job in its own new VM with 2 to 64 vCPU; billed by the millisecond at $0.001 per vCPU-minute, so a job costs about 1/5 of what it does on GitHub-hosted runners, with 12,000 vCPU-minutes free every month.
 
 #### Sandboxes and Harnesses
 
 - [Adaptive](https://www.adaptive.live/) `alive` — access control plane for human, workload, and AI identities in hybrid environments.
-- [AgentBox](https://github.com/madarco/agentbox) `alive` — run multiple coding agents (Claude Code, Codex, OpenCode) in parallel sandboxed VMs across local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B, DigitalOcean); sub-1s checkpoints, git credentials kept on the host.
+- [Agent37](https://www.agent37.com) `alive` — persistent sandboxes and full Linux VMs for AI agents: files kept across sessions and restarts, auto-sleep when idle with wake on the next request, backups, a plain HTTPS/JSON API, and templates for Claude Code, Codex, OpenCode and Hermes.
+- [AgentBox](https://github.com/madarco/agentbox) `alive` — run Claude Code, Codex and other agents in parallel with your skills, memory and subscriptions. Each agent runs in isolation using Docker, a local VM on macOS, a self-hosted server or a cloud provider (Hetzner, DigitalOcean, Daytona, Vercel Sandbox or E2B).
 - [Apidly](https://apidly.com) `alive` — AI developer platform to build, deploy and serve AI: GPU servers and ready-made templates, billed by the second from prepaid credit.
 - [Beam Cloud](https://www.beam.cloud/) `alive` — AI infrastructure for sandboxes, inference, and training with ultrafast boot times and instant autoscaling.
 - [boxd](https://boxd.sh) `alive` — composable computers for devs and agents: real hardware-isolated Linux VMs in the cloud; compose one, then spin up as many as you need.
 - [briq](https://briq.cloud) `alive` — cloud sandboxes and services for agents: Firecracker microVMs running Postgres, Redis or any OCI image, billed per second and hosted in the EU by default; CLI, REST API and MCP server.
 - [Buddy.Works](https://buddy.works) `alive` — sandbox VMs for AI coding agents with app hosting, git repositories, and CI/CD workflows; accessible via REST API, MCP server, and the bdy CLI.
 - [CloudGPU](https://cloudgpu.app) `alive` — RTX 4090/5090 GPU instances for AI training and inference, an OpenAI-compatible API for open models, and an open-source MCP server that lets agents rent, use and release GPUs.
+- [Cubicle](https://cubicle.sh) `alive` — full Linux VMs for AI agents, each with its own kernel, Docker and a desktop: pause with memory, forks and snapshots, billed per second and hosted in Europe; HTTP API, CLI and TypeScript SDK.
 - [Daytona](https://www.daytona.io/) `alive` — secure infrastructure for running AI-generated code with 90ms environment creation and stateful operations.
 - [Depot Sandboxes](https://depot.dev/products/sandboxes) `alive` - isolated Linux microVMs on x86-64 or ARM64 for running code, tests, and agents, with Docker inside; created and controlled from a Node.js SDK.
 - [E2B](https://e2b.dev/) `alive` — secure computers/sandboxes for AI agents; used by 88% of Fortune 100 companies.
+- [Heaven](https://heaven.dev) `alive` — Linux VM sandboxes for AI agents, each with its own kernel and root; pause with memory and processes kept, start many from one disk snapshot, billed per second; driven by CLI, API, SDKs or MCP.
 - [koigrid Sandboxes](https://koigrid.com/sandboxes) `alive` — Firecracker microVMs and one-shot sandboxes for AI agents: pause with memory, fork, snapshots, billed per second; driven by API, CLI or MCP.
 - [Lizard Sandboxes](https://lizard.build/sandboxes) `alive` — Firecracker microVM sandboxes for AI agents, each with its own kernel, driven by the Lizard CLI, an SDK or an MCP server, with templates for Claude Code and Codex; pause, snapshots and forks keep files; billed per second (Small, 2 vCPU and 4 GB, is $0.0162 an hour); Pro is $19 a month with $19 of usage included.
-- [LumiCloud](https://lumicloud.ai) `alive` — Firecracker microVM sandboxes for AI agents in Singapore, compatible with E2B's SDKs (set `E2B_DOMAIN`); pause with memory, snapshots, billed per second; remote MCP server.
+- [LumiCage](https://lumicage.com) `alive` — Firecracker microVM sandboxes for AI agents in Singapore, compatible with E2B's SDKs (set `E2B_DOMAIN`); pause with memory, snapshots, billed per second; remote MCP server.
 - [Modal](https://modal.com) `alive` — serverless platform for AI and data teams.
 - [QIT](https://qit.energy) `alive` — GPU containers. Built for AI; AI Model API plus serverless/reserved GPUs (QIT Pods).
+- [Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes) `alive` — Linux microVMs for AI agents that start in about 0.5 s, billed to the millisecond; pause with memory kept and resume in about 0.5 s, snapshots, outbound network rules and approvals for risky commands; TypeScript and Python SDKs and a remote MCP server.
 - [Ravion](https://www.ravion.com/) `alive` — Vercel-like experience in your own AWS account for agents and humans; manage and monitor Terraform resources, builds, and deploys in one place.
 - [Runloop](https://www.runloop.ai/) `alive` — AI agent accelerator with secure code sandboxes and evaluations for production agents.
 - [RunPod](https://www.runpod.io) `alive` — GPU cloud for AI training and inference workloads.
 - [Runtime Cloud](https://withruntime.com) `alive` — Firecracker microVM sandboxes for AI agents, billed on active CPU ($0.025 per vCPU-hour) with no plan fee; pause and wake with memory kept, and E2B/Daytona SDK-compatible.
+- [virtax](https://virtax.dev) `alive` — source-available platform for running KVM microVM sandboxes on your own servers: snapshots and forks of running machines, storage, networking and live migration under one API.
 
 #### Jamstack
 
@@ -179,6 +197,7 @@ Following providers and products are listed in alphabetical order.
 - [BoltOps](https://www.boltops.com/) `alive` — DevOps-as-a-service.
 - [Canine](https://canine.sh/) `alive` — open source PaaS for Kubernetes; Heroku simplicity with Kubernetes power.
 - [Caprover](https://caprover.com/) `alive` — scalable, free, self-hosted PaaS.
+- [Changeover](https://github.com/upWatchly/changeover) `alive` — deploy Docker Compose services behind Traefik on one host and roll back grouped releases.
 - [Cloud Foundry](https://www.cloudfoundry.org/) `alive` — open source platform for cloud-native application development.
 - [Cloud in a Bottle](https://cloudinabottle.org/) `alive` — deploy apps from Git repos as rootless Podman containers on a server you control, with per-app subdomains and custom TCP/UDP ports.
 - [Coolify](https://coolify.io/) `alive` — self-hosting platform; open-source alternative to Heroku for apps, databases, and 280+ services.
@@ -193,6 +212,7 @@ Following providers and products are listed in alphabetical order.
 - [dyrector.io](https://dyrector.io/) `alive` — self-hosted continuous delivery & deployment platform with version management.
 - [Easypanel](https://easypanel.io) `alive` — modern server control panel for deploying apps and databases.
 - [Flynn](https://github.com/flynn/flynn) `defunct` — next-generation open source PaaS; project unmaintained.
+- [Freeploy](https://freeploy.io) `alive` — open-source Coolify port in TypeScript; a free hosted panel deploys apps, databases and Docker Compose stacks to your own servers over SSH.
 - [Hatchbox](https://www.hatchbox.io) `alive` — cost-effective hosting for Rails, Ruby, and Node.js on your own infrastructure.
 - [Hephy](https://web.teamhephy.com/) `defunct` — site offline; community-maintained successor to Deis is no longer reachable.
 - [Hosbah](https://hosbah.com) `alive` — open-source (AGPL-3.0) server management and app hosting: bring your own servers or Proxmox, git deploys with zero downtime, databases, backups and tunnels.
@@ -203,7 +223,7 @@ Following providers and products are listed in alphabetical order.
 - [Kamal](https://kamal-deploy.org) `alive` — deploy web apps anywhere from bare metal to cloud VMs (by 37signals).
 - [Knative](https://knative.dev/docs/) `alive` — Kubernetes-based platform for serverless workloads.
 - [Komodor](https://komodor.com/) `alive` — autonomous AI SRE platform for Kubernetes.
-- [Kubeless](https://kubeless.io/) `defunct` — Kubernetes-native serverless framework; the repository was archived on December 15, 2021 and is no longer maintained.
+- [Kubeless](https://github.com/vmware-archive/kubeless) `defunct` — Kubernetes-native serverless framework; the repository was archived on December 15, 2021 and is no longer maintained.
 - [Kubernetes](https://kubernetes.io/) `alive` — production-grade container orchestration.
 - [Kubero](https://github.com/kubero-dev/kubero) `alive` — free, self-hosted PaaS alternative running on Kubernetes.
 - [Levelrail](https://levelrail.com) `alive` — lightweight, open source, self-hosted deployment platform in one Go binary (about 200 MB RAM): git push to your own servers with automatic HTTPS, rollbacks and built-in metrics and logs.
@@ -223,6 +243,7 @@ Following providers and products are listed in alphabetical order.
 - [Porter](https://porter.run) `alive` — deploys apps effortlessly to your own AWS, GCP, or Azure account; SOC 2 & HIPAA compliant with autoscaling.
 - [Qovery](https://www.qovery.com/) `alive` — Kubernetes management platform (also listed under PaaS).
 - [Setops](https://www.setops.co/) `defunct` — site offline.
+- [Shipkeep](https://github.com/shipkeepdev/shipkeep) `alive` — deploys apps from GitHub and runs databases on your own servers using outbound agents.
 - [Skaffold](https://skaffold.dev/) `alive` — fast, repeatable, simple workflow for Kubernetes development.
 - [Spacecloud](https://space-cloud.io/) `alive` — instant realtime APIs for serverless apps.
 - [Spaceship / Shipmate](https://shipmate.run/) `alive` — one-click code launcher.
