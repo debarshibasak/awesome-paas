@@ -126,6 +126,7 @@ Following providers and products are listed in alphabetical order.
 - [Zerops](https://zerops.io) `alive` — bare-metal developer cloud with full Linux containers, hardware-only pricing, and managed databases on project-private networking.
 - [Zimki](https://www.slideshare.net/swardley/zimki-2006) `defunct` — historical; one of the original platform-as-a-service offerings, from Canon.
 - [Zinn Deploy](https://zinndeploy.com) `alive` — container hosting that AI coding tools can deploy to over MCP; builds Node, Python, PHP and static sites from Git without a Dockerfile, or runs your own Dockerfile or image, and scans the code for leaked keys before each build; one free app that sleeps after 30 minutes without visitors, paid from $4.99/month.
+- [Zipline](https://zipline.fast) `alive` — runs GitHub Actions jobs on managed Linux machines with 2 to 64 vCPU; CI jobs only, it does not host applications; billed by the millisecond at $0.001 per vCPU-minute, with 12,000 vCPU-minutes free every month.
 
 #### Sandboxes and Harnesses
 
