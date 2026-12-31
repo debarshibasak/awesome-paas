@@ -104,6 +104,7 @@ Following providers and products are listed in alphabetical order.
 - [Sevalla](https://sevalla.com) `alive` — modern application hosting platform from Kinsta.
 - [Simafri App Hosting](https://www.simafri.com/en/app-hosting/) `alive` - managed hosting for Laravel, Symfony and Node.js applications on allocated cores, memory and disk, with no system to administer; deploy over SSH, with Git or from GitHub, MariaDB or PostgreSQL included, security, updates and backups handled by Simafri. From US$9.99 excl. tax per month.
 - [Sliplane.io](https://sliplane.io) `alive` — fully managed Container as a Service platform that simplifies Docker hosting.
+- [SmallRun](https://www.smallrun.app) `alive` — hosting for small web apps written by AI agents: the agent deploys with a CLI or an MCP server, files and SQLite are kept across deploys, and the platform signs people in to private apps; 24-hour trial with no card, then $4/month per app slot.
 - [SnapDeploy](https://snapdeploy.dev) `alive` — Docker container hosting on AWS. Deploy for free, pay only when you need always on.
 - [sota.io](https://sota.io) `alive` — EU-native managed PaaS on Hetzner Germany infrastructure, git-push deploy for any language, managed PostgreSQL 17 included, no US parent/CLOUD Act exposure, from EUR 9/month.
 - [Staxa](https://staxa.dev) `alive` — multi-tenant app hosting for small businesses; each customer gets their own app, database, subdomain and SSL in an isolated Kubernetes namespace, provisioned from a dashboard or an API.
