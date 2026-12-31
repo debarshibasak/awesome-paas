@@ -125,7 +125,7 @@ Following providers and products are listed in alphabetical order.
 
 - [Adaptive](https://www.adaptive.live/) `alive` — access control plane for human, workload, and AI identities in hybrid environments.
 - [Agent37](https://www.agent37.com) `alive` — persistent sandboxes and full Linux VMs for AI agents: files kept across sessions and restarts, auto-sleep when idle with wake on the next request, backups, a plain HTTPS/JSON API, and templates for Claude Code, Codex, OpenCode and Hermes.
-- [AgentBox](https://github.com/madarco/agentbox) `alive` — run multiple coding agents (Claude Code, Codex, OpenCode) in parallel sandboxed VMs across local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B, DigitalOcean); sub-1s checkpoints, git credentials kept on the host.
+- [AgentBox](https://github.com/madarco/agentbox) `alive` — run Claude Code, Codex and other agents in parallel with your skills, memory and subscriptions. Each agent runs in isolation using Docker, a local VM on macOS, a self-hosted server or a cloud provider (Hetzner, DigitalOcean, Daytona, Vercel Sandbox or E2B).
 - [Apidly](https://apidly.com) `alive` — AI developer platform to build, deploy and serve AI: GPU servers and ready-made templates, billed by the second from prepaid credit.
 - [Beam Cloud](https://www.beam.cloud/) `alive` — AI infrastructure for sandboxes, inference, and training with ultrafast boot times and instant autoscaling.
 - [boxd](https://boxd.sh) `alive` — composable computers for devs and agents: real hardware-isolated Linux VMs in the cloud; compose one, then spin up as many as you need.
