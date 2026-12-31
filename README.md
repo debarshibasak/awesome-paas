@@ -69,6 +69,7 @@ Following providers and products are listed in alphabetical order.
 - [Heroku](https://www.heroku.com) `alive` — original cloud application platform, acquired by Salesforce.
 - [Hostim.dev](https://hostim.dev/) `alive` — EU container hosting on Kubernetes in Germany: deploy Docker images, Compose files or Git repos, with managed Postgres, MySQL, Redis and volumes, HTTPS and logs. Flat prices from €2.50/month per app; each project gets free small databases and a 1 GB volume; 5-day trial, no card needed.
 - [IBM Cloud Code Engine](https://cloud.ibm.com/codeengine) `alive` — fully managed serverless platform on IBM Cloud.
+- [Inquir Compute](https://inquir.org/en/) `alive` — PaaS for deploying containerized applications and serverless functions, with private PostgreSQL and Redis services, release previews and rollback, and deployment via the web console, CLI or MCP; prepaid usage-based billing.
 - [InstaPods](https://instapods.com) `alive` — one-command deploys for AI-built apps; $3/mo after 7-day free trial.
 - [koigrid](https://koigrid.com) `alive` — deploy apps from Git or Docker plus managed HA Postgres, Valkey cache, S3-compatible storage and cron jobs, priced per reserved GB of RAM with no egress fees; full REST API, CLI and remote MCP server.
 - [Koyeb](https://www.koyeb.com) `alive` — high-performance infrastructure for APIs, inference, and databases across CPUs, GPUs, and accelerators.
