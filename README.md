@@ -211,6 +211,7 @@ Following providers and products are listed in alphabetical order.
 - [dyrector.io](https://dyrector.io/) `alive` — self-hosted continuous delivery & deployment platform with version management.
 - [Easypanel](https://easypanel.io) `alive` — modern server control panel for deploying apps and databases.
 - [Flynn](https://github.com/flynn/flynn) `defunct` — next-generation open source PaaS; project unmaintained.
+- [Freeploy](https://freeploy.io) `alive` — open-source Coolify port in TypeScript; a free hosted panel deploys apps, databases and Docker Compose stacks to your own servers over SSH.
 - [Hatchbox](https://www.hatchbox.io) `alive` — cost-effective hosting for Rails, Ruby, and Node.js on your own infrastructure.
 - [Hephy](https://web.teamhephy.com/) `defunct` — site offline; community-maintained successor to Deis is no longer reachable.
 - [Hosbah](https://hosbah.com) `alive` — open-source (AGPL-3.0) server management and app hosting: bring your own servers or Proxmox, git deploys with zero downtime, databases, backups and tunnels.
